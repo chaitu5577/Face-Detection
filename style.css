@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #141e30, #243b55, #4776e6);
+    padding: 20px;
+}
+
+/* Main container */
+.container {
+    width: 90%;
+    max-width: 750px;
+    padding: 35px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    color: white;
+}
+
+/* Heading */
+h1 {
+    margin-bottom: 12px;
+}
+
+/* Description */
+p {
+    margin-bottom: 20px;
+}
+
+/* Video container */
+.video-container {
+    position: relative;
+    width: 100%;
+    margin: 20px auto;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    background: #000;
+}
+
+/* Webcam */
+video {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Detection canvas */
+canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 2;
+}
+
+/* Start Camera button */
+button {
+    padding: 12px 30px;
+    background: linear-gradient(135deg, #e63946, #ff6b6b);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    margin: 12px 0;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(230, 57, 70, 0.5);
+}
+
+button:disabled {
+    background: #777;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Detection result */
+#result {
+    color: #ffd6d6;
+    margin-top: 15px;
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    .container {
+        width: 100%;
+        padding: 22px 16px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
